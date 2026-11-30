@@ -1,0 +1,9 @@
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The full text of the license is available at https://openfontlicense.org and is
+also reproduced in LICENSE.txt, next to this file, for the IBM Plex family that
+uses the same license.
+
+Inter is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, either express or implied.
